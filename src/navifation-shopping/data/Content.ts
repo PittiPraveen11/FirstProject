@@ -1,0 +1,242 @@
+export const PRODUCTS_LIST: Product[] = [
+  {
+    id: '1',
+    name: 'Rolls-Royce Phantom Series II',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 104800000,
+    discountPrice: 99900000,
+    offerPercentage: 5,
+    rating: 4.9,
+    ratingCount: 215,
+    tags: [
+      '6.75L V12 Twin-Turbo Engine',
+      'Ultra-Luxury Limousine',
+      'Handcrafted Bespoke Interior',
+    ],
+  },
+  {
+    id: '2',
+    name: 'Lamborghini Revuelto',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 88900000,
+    discountPrice: 85900000,
+    offerPercentage: 3,
+    rating: 4.8,
+    ratingCount: 520,
+    tags: [
+      'Plug‑in Hybrid V12 Powertrain',
+      'Over 1000 hp Output',
+      'Carbon-Fibre Monocoque',
+    ],
+  },
+  {
+    id: '3',
+    name: 'Ferrari SF90 Stradale',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 86100000,
+    discountPrice: 82500000,
+    offerPercentage: 4,
+    rating: 4.8,
+    ratingCount: 410,
+    tags: [
+      'Plug‑in Hybrid V8 Supercar',
+      'All-Wheel Drive',
+      'Track-Focused Aerodynamics',
+    ],
+  },
+  {
+    id: '4',
+    name: 'Rolls-Royce Cullinan',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 69500000,
+    discountPrice: 66900000,
+    offerPercentage: 4,
+    rating: 4.7,
+    ratingCount: 360,
+    tags: [
+      'Luxury SUV',
+      '6.75L Twin‑Turbo V12',
+      'All-Terrain Capability',
+    ],
+  },
+  {
+    id: '5',
+    name: 'Rolls-Royce Ghost',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 71600000,
+    discountPrice: 68900000,
+    offerPercentage: 4,
+    rating: 4.8,
+    ratingCount: 295,
+    tags: [
+      '6.75L V12 Twin‑Turbo',
+      'Executive Rear Lounge',
+      'Magic Carpet Ride Comfort',
+    ],
+  },
+  {
+    id: '6',
+    name: 'Mercedes-Maybach S 680',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 38000000,
+    discountPrice: 35900000,
+    offerPercentage: 6,
+    rating: 4.8,
+    ratingCount: 610,
+    tags: [
+      '6.0L V12 Twin‑Turbo',
+      'Executive Rear Lounge Seats',
+      'E‑Active Body Control',
+    ],
+  },
+  {
+    id: '7',
+    name: 'Porsche 911 Turbo S',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 38000000,
+    discountPrice: 36400000,
+    offerPercentage: 4,
+    rating: 4.9,
+    ratingCount: 840,
+    tags: [
+      '3.8L Twin‑Turbo Flat‑6',
+      'All-Wheel Drive',
+      'Iconic Sports Coupe',
+    ],
+  },
+  {
+    id: '8',
+    name: 'Bentley Continental GT',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 50300000,
+    discountPrice: 47900000,
+    offerPercentage: 5,
+    rating: 4.7,
+    ratingCount: 420,
+    tags: [
+      'Luxury Grand Tourer',
+      'V8 / W12 Engine Options',
+      'Premium Leather Cabin',
+    ],
+  },
+  {
+    id: '9',
+    name: 'Bentley Flying Spur',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 61000000,
+    discountPrice: 58900000,
+    offerPercentage: 3,
+    rating: 4.6,
+    ratingCount: 260,
+    tags: [
+      'Ultra-Luxury Sedan',
+      'All-Wheel Steering',
+      'Rear Seat Entertainment',
+    ],
+  },
+  {
+    id: '10',
+    name: 'Range Rover Autobiography LWB',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 42500000,
+    discountPrice: 39900000,
+    offerPercentage: 6,
+    rating: 4.7,
+    ratingCount: 950,
+    tags: [
+      'Luxury SUV',
+      'Terrain Response 2',
+      'Executive Rear Seats',
+    ],
+  },
+  {
+    id: '11',
+    name: 'Ferrari 296 GTB',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 52000000,
+    discountPrice: 48900000,
+    offerPercentage: 6,
+    rating: 4.7,
+    ratingCount: 340,
+    tags: [
+      'V6 Plug‑in Hybrid',
+      'Rear‑Wheel Drive',
+      'Active Aerodynamics',
+    ],
+  },
+  {
+    id: '12',
+    name: 'McLaren 750S Coupe',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 52000000,
+    discountPrice: 49900000,
+    offerPercentage: 4,
+    rating: 4.8,
+    ratingCount: 180,
+    tags: [
+      '4.0L Twin‑Turbo V8',
+      'Lightweight Carbon Structure',
+      'Track-Focused Supercar',
+    ],
+  },
+  {
+    id: '13',
+    name: 'Aston Martin DB12',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 48000000,
+    discountPrice: 45900000,
+    offerPercentage: 4,
+    rating: 4.6,
+    ratingCount: 160,
+    tags: [
+      'Twin‑Turbo V8 Grand Tourer',
+      'Luxury Sports Coupe',
+      'Advanced Infotainment Suite',
+    ],
+  },
+  {
+    id: '14',
+    name: 'Lotus Eletre R',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 29900000,
+    discountPrice: 28500000,
+    offerPercentage: 5,
+    rating: 4.5,
+    ratingCount: 130,
+    tags: [
+      'All-Electric Hyper-SUV',
+      'High-Performance Dual Motors',
+      'Active Aero Elements',
+    ],
+  },
+  {
+    id: '15',
+    name: 'BMW XM Label',
+    imageUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsIW50o_QMMCnEhYV8F6ASZO59RSI9SSe4w&s',
+    originalPrice: 31500000,
+    discountPrice: 29900000,
+    offerPercentage: 5,
+    rating: 4.4,
+    ratingCount: 220,
+    tags: [
+      'High-Performance Plug‑in Hybrid SUV',
+      'M xDrive All-Wheel Drive',
+      'Distinctive M Design',
+    ],
+  },
+];
